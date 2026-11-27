@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "1c-agent": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["server.py"],
+      "env": {
+        "PYTHONIOENCODING": "utf-8",
+        "1C_AGENT_INFOBASE": "MyServer/MyBase",
+        "1C_AGENT_USER": "infobase_user",
+        "1C_AGENT_PASSWORD": "change-me",
+        "1C_AGENT_SERVER": "MyServer"
+      }
+    }
+  }
+}
